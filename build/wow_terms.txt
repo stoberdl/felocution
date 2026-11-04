@@ -1,0 +1,71 @@
+# Game words autocorrect must leave alone. One or more per line, lowercase.
+# classes, specs, roles
+warrior paladin hunter rogue priest shaman mage warlock monk druid deathknight dk demonhunter dh evoker
+arms fury prot protection holy retribution ret beastmastery bm marksmanship mm survival sv assassination
+sin outlaw subtlety sub discipline disc shadow elemental ele enhancement enh resto restoration arcane fire
+frost affliction affli demonology demo destruction destro brewmaster mistweaver windwalker ww balance boomkin
+feral guardian bear unholy blood havoc vengeance devastation preservation augmentation aug
+tank tanks tanking healer healers healing heals dps damage melee ranged caster casters offtank mt ot
+# races
+human humans dwarf dwarves dwarven gnome gnomes nightelf nelf draenei worgen orc orcs troll trolls tauren
+undead forsaken bloodelf belf goblin goblins pandaren nightborne highmountain voidelf lightforged
+darkiron kultiran zandalari vulpera mechagnome dracthyr earthen alliance horde
+# chat and group shorthand
+lfg lfm lf lf1m lf2m lf3m lf4m wts wtb wtt pst inv invite brb afk omw gg ggs gz grats gratz ty tyvm thx np
+pls plz lol lmao rofl kek wp gl hf glhf idk imo tbh irl ofc rn nvm ok okay kk yw ur u r y ya yah yeah yep
+nope nah hmm hm ugh uh um aight sup yo heya hiya hai meowdy oom oor los cc aoe dot dots hot hots cd cds
+cooldown cooldowns buff buffs debuff debuffs nerf nerfed buff buffed proc procs crit crits mana rage energy
+focus aggro threat taunt pull pulls puller wipe wiped wipes rez res ress rezz bres brez soulstone ss
+summon summons summ hearth hearthstone hs mount mounts flightpath fp ah bis ilvl gs dkp loot looted
+ninja ninjaed roll rolls ms os greed need mog transmog alt alts main mains toon toons noob noobs nub
+newb pug pugs guildie guildies raider raiders raiding dungeon dungeons instance instances heroic hc
+mythic keystone keystones key keys affix affixes rio vault delve delves scenario scenarios quest quests
+questline questing daily dailies weekly weeklies rep reputation honored revered exalted renown
+xp exp lvl leveling levelling ding dinged gold silver copper mats herb herbs ore ores bags bag
+# professions
+alchemy alchemist blacksmithing blacksmith bs enchanting enchanter ench engineering engineer engi
+herbalism herbalist inscription scribe jewelcrafting jc jeweler leatherworking lw leatherworker mining
+miner skinning skinner tailoring tailor cooking fishing archaeology firstaid
+# places and instances (classic onwards)
+azeroth kalimdor stormwind ironforge darnassus exodar orgrimmar undercity thunderbluff silvermoon
+dalaran shattrath elwynn westfall redridge duskwood stranglethorn stv barrens durotar mulgore teldrassil
+darkshore ashenvale stonetalon desolace feralas tanaris ungoro silithus winterspring felwood azshara
+hinterlands arathi badlands searing burning steppes plaguelands epl wpl tirisfal silverpine hillsbrad
+alterac wetlands lochmodan dunmorogh deadmines vc wailing caverns wc shadowfang sfk stockades stocks bfd
+blackfathom gnomeregan gnomer razorfen rfk rfd scarlet sm uldaman ulda zulfarrak zf maraudon mara
+sunken st brd lbrs ubrs dire maul dm scholo scholomance strat stratholme mc molten onyxia ony bwl zg
+aq aq20 aq40 naxx naxxramas karazhan kara gruul magtheridon ssc tk hyjal bt sunwell icc ulduar toc
+# names players type a lot
+thrall jaina sylvanas arthas illidan anduin varian garrosh vol'jin baine cairne tyrande malfurion
+khadgar medivh ragnaros onyxia nefarian kel'thuzad hogger vancleef edwin leeroy jenkins
+# creatures
+gryphon gryphons wyvern wyverns murloc murlocs kobold kobolds defias quilboar quilboars harpy harpies centaur centaurs
+whelp whelps satyr satyrs gnoll gnolls ogre ogres trogg troggs worg worgs basilisk basilisks naga furbolg furbolgs
+raptor raptors elemental elementals dragonkin drake drakes murk thistlefur venture scourge ghoul ghouls abomination
+# verbs and slang
+gank ganks ganking ganked ganker gankers kite kited kiting twink twinks respec respecs zerg zerging aoeing aoe'd
+sap sapped polymorph poly sheep sheeped stealth stealthed oom ooming geared undergeared overgeared consumable consumables
+flask flasks elixir elixirs healthstone healthstones felhunter voidwalker succubus felguard imp reforge reforging glyph glyphs
+guildmate guildmates shard sharding layering battleground battlegrounds bg bgs warsong wsg ab av arena arenas pvp pve
+spec specs talent talents mob mobs adds trash zerging farm farming grind grinding grinder pots manapot manapots
+hearthed portal portals ported soulstoned rezzed rezzing bubble bubbled shield shielded dispel dispelled cleanse decurse
+# NPC roles and bosses people name in chat
+questgiver questgivers quartermaster innkeeper flightmaster vendor vendors repair repairs trainer trainers
+hogger vancleef mutanus arugal mograine herod whitemane bloodmage thalnos mannoroth gahz'rilla hakkar jindo
+thekal arlokk mandokir venoxis marli jeklik gri'lek renataki wushoolay hazza'rah
+lucifron magmadar gehennas garr geddon shazzrah sulfuron golemagg majordomo ragnaros onyxia
+razorgore vaelastrasz broodlord firemaw ebonroc flamegor chromaggus nefarian
+skeram sartura fankriss viscidus huhuran twin emperors ouro cthun c'thun
+anub'rekhan faerlina maexxna noth heigan loatheb razuvious gothik patchwerk grobbulus gluth thaddius sapphiron kel'thuzad
+drakkisath rend gyth beast baron rivendare gandling ras frostwhisper ramstein balnazzar dagran thaurissan emperor
+gnarlpine defias kolkar razormane bristleback deadmines edwin
+pala pallies pallys shammies
+cath lib gy arm armory uc org org's sw tb darn if bio gtg gn gnight kings wisdom might fort int ai mageweave silk wool linen runecloth thorium ding dinged stone
+
+# added for WoW Forever (2.0): new dungeons, raids, feral and druid words
+thanes lordaeron dalaran kroldok krol'dok alcaz blackmaw shaper shaper's barrow deeps hyjal
+moonkin swiftmend rejuv innervate powershift powershifting shapeshift shapeshifting catform bearform shifting
+furor lacerate rake rip shred ravage prowl windfury wf polyd ashbringer sulfuras atiesh thunderfury
+goldshire xroads gadgetzan lightshope stonard southshore tarren astranaar auberdine theramore
+everlook ratchet menethil dustwallow healz warr huntard lockie rdps mdps roid relog dced strat strats
+ferals boomkins wolfshead sunder whetstone weightstone
